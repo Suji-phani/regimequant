@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #070b14;
+  color: #e2e8f0;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+}
+
+.terminal-card {
+  @apply bg-[#0c1322] border border-slate-800/80 rounded-xl shadow-lg;
+}
+
+.metric-value {
+  @apply font-mono tracking-tight;
+}
